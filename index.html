@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile Card Generator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <!-- HEADER -->
+
+        <div class="title">
+
+            <h1>User Profile Card Generator</h1>
+
+            <p>Python Flask • POST Request • Dynamic UI</p>
+
+        </div>
+
+        <!-- CONTENT -->
+
+        <div class="container">
+
+            <!-- LEFT PANEL -->
+
+            <div class="card form-card">
+
+                <h2>
+                    <i class="fa-solid fa-user-plus"></i>
+                    User Details
+                </h2>
+
+                <div class="input-group">
+
+                    <label>Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Bio</label>
+
+                    <textarea
+                        id="bio"
+                        placeholder="Tell something about yourself"></textarea>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Image URL</label>
+
+                    <input
+                        type="text"
+                        id="image"
+                        placeholder="https://example.com/photo.jpg">
+
+                </div>
+
+                <button id="generateBtn">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Generate Profile
+
+                </button>
+
+            </div>
+
+            <!-- MIDDLE PANEL -->
+
+            <div class="card backend-card">
+
+                <h2>
+
+                    <i class="fa-brands fa-python"></i>
+
+                    Python Backend
+
+                </h2>
+
+                <div class="backend-flow">
+
+                    <div class="flow-box">
+
+                        <i class="fa-solid fa-upload"></i>
+
+                        <h3>POST Request</h3>
+
+                        <p>User data is sent to Flask.</p>
+
+                    </div>
+
+                    <div class="arrow">
+
+                        ↓
+
+                    </div>
+
+                    <div class="flow-box">
+
+                        <i class="fa-solid fa-gears"></i>
+
+                        <h3>Processing</h3>
+
+                        <p>Python validates the information.</p>
+
+                    </div>
+
+                    <div class="arrow">
+
+                        ↓
+
+                    </div>
+
+                    <div class="flow-box">
+
+                        <i class="fa-solid fa-reply"></i>
+
+                        <h3>JSON Response</h3>
+
+                        <p>Formatted profile returned.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT PANEL -->
+
+            <div class="card profile-card">
+
+                <h2>
+
+                    <i class="fa-solid fa-address-card"></i>
+
+                    Generated Profile
+
+                </h2>
+
+                <div id="profile">
+
+                    <img
+                        id="profileImage"
+                        src="https://via.placeholder.com/180"
+                        alt="Profile">
+
+                    <h3 id="profileName">
+
+                        Your Name
+
+                    </h3>
+
+                    <p id="profileBio">
+
+                        Your bio will appear here.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
